@@ -1,7 +1,7 @@
 from sqlalchemy import Column, Integer, String
 from sqlalchemy.orm import relationship
 
-from app.persistence import Base
+from app.persistence.base import Base
 
 
 class User(Base):
